@@ -1,0 +1,49 @@
+[
+  { "id": 1, "name": "Gaming Mouse Pro X", "price": 1299, "image": "assets/products/mouse1.jpeg", "category": "mouse" },
+  { "id": 2, "name": "RGB Gaming Mouse Elite", "price": 1599, "image": "assets/products/mouse2.jpg", "category": "mouse" },
+  { "id": 3, "name": "Wireless Silent Mouse", "price": 999, "image": "assets/products/mouse3.jpg", "category": "mouse" },
+  { "id": 4, "name": "Ergonomic Office Mouse", "price": 899, "image": "assets/products/mouse4.jpg", "category": "mouse" },
+  { "id": 5, "name": "Ultra DPI Gaming Mouse", "price": 1799, "image": "assets/products/mouse5.jpg", "category": "mouse" },
+
+  { "id": 6, "name": "Mechanical Keyboard RGB", "price": 2999, "image": "assets/products/keyboard1.jpg", "category": "keyboard" },
+  { "id": 7, "name": "Wireless Keyboard Slim", "price": 1899, "image": "assets/products/keyboard2.jpg", "category": "keyboard" },
+  { "id": 8, "name": "Gaming Keyboard Blue Switch", "price": 3499, "image": "assets/products/keyboard3.jpg", "category": "keyboard" },
+  { "id": 9, "name": "Office Keyboard Classic", "price": 1199, "image": "assets/products/keyboard4.jpg", "category": "keyboard" },
+  { "id": 10, "name": "Compact 60% Keyboard", "price": 2499, "image": "assets/products/keyboard5.jpg", "category": "keyboard" },
+
+  { "id": 11, "name": "SSD 256GB NVMe", "price": 2499, "image": "assets/products/ssd1.jpg", "category": "ssd" },
+  { "id": 12, "name": "SSD 512GB NVMe", "price": 3999, "image": "assets/products/ssd2.jpg", "category": "ssd" },
+  { "id": 13, "name": "SSD 1TB NVMe", "price": 6999, "image": "assets/products/ssd3.jpg", "category": "ssd" },
+  { "id": 14, "name": "Portable External SSD", "price": 5499, "image": "assets/products/ssd4.jpg", "category": "ssd" },
+  { "id": 15, "name": "High Speed SSD Pro", "price": 8299, "image": "assets/products/ssd5.jpg", "category": "ssd" },
+
+  { "id": 16, "name": "HDD 1TB Internal", "price": 2999, "image": "assets/products/hdd1.jpg", "category": "hdd" },
+  { "id": 17, "name": "HDD 2TB Internal", "price": 4499, "image": "assets/products/hdd2.jpg", "category": "hdd" },
+  { "id": 18, "name": "External HDD 1TB", "price": 3999, "image": "assets/products/hdd3.jpg", "category": "hdd" },
+  { "id": 19, "name": "External HDD 2TB", "price": 5499, "image": "assets/products/hdd4.jpg", "category": "hdd" },
+  { "id": 20, "name": "Gaming HDD Ultra", "price": 5999, "image": "assets/products/hdd5.jpg", "category": "hdd" },
+
+  { "id": 21, "name": "Gaming RAM 8GB DDR4", "price": 2999, "image": "assets/products/ram1.jpg", "category": "ram" },
+  { "id": 22, "name": "Gaming RAM 16GB DDR4", "price": 4599, "image": "assets/products/ram2.jpg", "category": "ram" },
+  { "id": 23, "name": "Gaming RAM 32GB DDR4", "price": 8599, "image": "assets/products/ram3.jpg", "category": "ram" },
+  { "id": 24, "name": "RGB RAM 16GB Kit", "price": 5299, "image": "assets/products/ram4.jpg", "category": "ram" },
+  { "id": 25, "name": "Performance RAM Pro", "price": 7499, "image": "assets/products/ram5.jpg", "category": "ram" },
+
+  { "id": 26, "name": "Webcam 720p HD", "price": 1999, "image": "assets/products/webcam1.jpg", "category": "webcam" },
+  { "id": 27, "name": "Webcam Full HD 1080p", "price": 2999, "image": "assets/products/webcam2.jpg", "category": "webcam" },
+  { "id": 28, "name": "Streaming Webcam Pro", "price": 4999, "image": "assets/products/webcam3.jpg", "category": "webcam" },
+  { "id": 29, "name": "Auto Focus Webcam", "price": 3799, "image": "assets/products/webcam4.jpg", "category": "webcam" },
+  { "id": 30, "name": "Conference Webcam 4K", "price": 7999, "image": "assets/products/webcam5.jpg", "category": "webcam" },
+
+  { "id": 31, "name": "Gaming GPU RTX Entry", "price": 25999, "image": "assets/products/gpu1.jpg", "category": "gpu" },
+  { "id": 32, "name": "Gaming GPU RTX Advanced", "price": 45999, "image": "assets/products/gpu2.jpg", "category": "gpu" },
+  { "id": 33, "name": "Gaming GPU RTX Pro", "price": 69999, "image": "assets/products/gpu3.jpg", "category": "gpu" },
+  { "id": 34, "name": "Budget GPU Edition", "price": 18999, "image": "assets/products/gpu4.jpg", "category": "gpu" },
+  { "id": 35, "name": "Extreme Gaming GPU", "price": 89999, "image": "assets/products/gpu5.jpg", "category": "gpu" },
+
+  { "id": 36, "name": "Gaming Headset RGB", "price": 2499, "image": "assets/products/headset1.jpg", "category": "headset" },
+  { "id": 37, "name": "Noise Cancelling Headset", "price": 3499, "image": "assets/products/headset2.jpg", "category": "headset" },
+  { "id": 38, "name": "Wireless Gaming Headset", "price": 4999, "image": "assets/products/headset3.jpg", "category": "headset" },
+  { "id": 39, "name": "Studio Headset Pro", "price": 5999, "image": "assets/products/headset4.jpg", "category": "headset" },
+  { "id": 40, "name": "Surround Sound Headset", "price": 6999, "image": "assets/products/headset5.jpg", "category": "headset" }
+]

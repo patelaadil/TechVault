@@ -1,0 +1,17 @@
+.category-nav {
+  background: #181b20;
+  padding: 10px 0;
+  text-align: center;
+}
+
+.category-nav a {
+  margin: 0 15px;
+  color: #ccc;
+  text-decoration: none;
+  font-size: 14px;
+  transition: 0.3s;
+}
+
+.category-nav a:hover {
+  color: #00bfff;
+}

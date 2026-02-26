@@ -1,0 +1,35 @@
+<div class="container mt-5">
+  <h3>Your Cart</h3>
+
+  <div *ngIf="cartItems.length === 0">Cart is empty</div>
+
+  <div *ngFor="let item of cartItems" class="card p-3 mb-3">
+    <div class="d-flex align-items-center justify-content-between">
+      <div class="d-flex align-items-center">
+        <img [src]="item.product.image" width="80" class="me-3" />
+        <div>
+          <h6>{{ item.product.name }}</h6>
+          <p>₹ {{ item.product.price }}</p>
+        </div>
+      </div>
+
+      <div>
+        <button (click)="decrease(item)">-</button>
+        {{ item.quantity }}
+        <button (click)="increase(item)">+</button>
+        <button (click)="remove(item.product.id!)">Remove</button>
+      </div>
+    </div>
+  </div>
+
+  <div class="text-end mt-4" *ngIf="cartItems.length > 0">
+    <h4>Total: ₹ {{ getTotal() }}</h4>
+  </div>
+
+  <div class="text-end mt-3" *ngIf="cartItems.length > 0">
+    <button class="btn btn-success" routerLink="/checkout">
+      Proceed to Checkout
+    </button>
+  </div>
+  
+</div>

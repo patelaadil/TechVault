@@ -1,0 +1,19 @@
+<section class="hero">
+  <div class="hero-content">
+    <h1>Think Fast</h1>
+    <h2>Save Faster</h2>
+    <p>Upgrade your setup with premium accessories</p>
+  </div>
+</section>
+
+<div class="container mt-5">
+
+  <h4 class="section-title">Top Selling</h4>
+  <div class="product-grid">
+    <app-product-card
+      *ngFor="let p of products"
+      [product]="p">
+    </app-product-card>
+  </div>
+
+</div>
