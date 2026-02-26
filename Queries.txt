@@ -1,0 +1,2 @@
+- how add to cart badge works
+- what is 'sccs'
